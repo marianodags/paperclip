@@ -1,0 +1,123 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Google Flow Video Prompt",
+  "description": "Schema for MD Drama Productions Google Flow video prompts",
+  "type": "object",
+  "required": [
+    "format", "series_title", "episode_number", "clip_number",
+    "total_clips", "duration", "aspect_ratio", "style",
+    "continuity_from_previous", "characters_in_clip", "location",
+    "shots", "next_clip_starts_with", "negative_prompt"
+  ],
+  "properties": {
+    "format": {
+      "const": "series",
+      "description": "Identifies this as series format"
+    },
+    "series_title": {
+      "type": "string",
+      "description": "Full title of the drama series"
+    },
+    "episode_number": {
+      "type": "integer",
+      "minimum": 1,
+      "description": "1-based episode number in the series"
+    },
+    "clip_number": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 100,
+      "description": "1-based clip number within episode"
+    },
+    "total_clips": {
+      "type": "integer",
+      "minimum": 1,
+      "description": "Total number of clips in the episode"
+    },
+    "duration": {
+      "const": "10s",
+      "description": "Exact duration: 10 seconds"
+    },
+    "aspect_ratio": {
+      "const": "9:16",
+      "description": "Vertical 9:16 aspect ratio"
+    },
+    "style": {
+      "type": "string",
+      "description": "Locked visual style from Story Bible"
+    },
+    "continuity_from_previous": {
+      "type": "string",
+      "description": "Previous clip's next_clip_starts_with (empty for clip 1)"
+    },
+    "characters_in_clip": {
+      "type": "array",
+      "items": { "type": "string" },
+      "description": "Character IDs present in this clip"
+    },
+    "location": {
+      "type": "string",
+      "description": "Locked location description from Story Bible"
+    },
+    "shots": {
+      "type": "array",
+      "minItems": 3,
+      "maxItems": 3,
+      "items": {
+        "type": "object",
+        "required": ["shot", "time", "camera", "action", "dialogue"],
+        "properties": {
+          "shot": {
+            "type": "integer",
+            "minimum": 1,
+            "maximum": 3
+          },
+          "time": {
+            "enum": ["0-3s", "3-6s", "6-10s"]
+          },
+          "camera": {
+            "type": "string",
+            "description": "Camera direction and movement"
+          },
+          "action": {
+            "type": "string",
+            "description": "Character actions and visual content"
+          },
+          "dialogue": {
+            "oneOf": [
+              {
+                "type": "object",
+                "required": ["speaker", "line"],
+                "properties": {
+                  "speaker": {
+                    "type": "string",
+                    "description": "Character name from locked profile"
+                  },
+                  "line": {
+                    "type": "string",
+                    "description": "Tagalog dialogue, natural speech"
+                  }
+                }
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "description": "Speaker and dialogue, or null for dialogue-free shots"
+          }
+        }
+      }
+    },
+    "next_clip_starts_with": {
+      "type": "string",
+      "minLength": 1,
+      "description": "Exact description of next clip's opening moment"
+    },
+    "negative_prompt": {
+      "type": "string",
+      "minLength": 1,
+      "description": "What to avoid in video generation"
+    }
+  },
+  "additionalProperties": false
+}

@@ -1,0 +1,44 @@
+{
+  "format": "series",
+  "series_title": "SAMPLE DRAMA SERIES",
+  "episode_number": 1,
+  "clip_number": 1,
+  "total_clips": 18,
+  "duration": "10s",
+  "aspect_ratio": "9:16",
+  "style": "Filipino 2D anime melodrama, vibrant warm colors, cinematic lighting with dramatic shadows, expressive character designs, soft background glow effects.",
+  "continuity_from_previous": "",
+  "characters_in_clip": ["CHAR-001"],
+  "location": "LOC-001: Family home interior, early morning light filtering through window blinds, worn wooden floorboards, soft pastel walls, familiar but lived-in appearance.",
+  "shots": [
+    {
+      "shot": 1,
+      "time": "0-3s",
+      "camera": "Close-up, slight handheld for intimacy",
+      "action": "CHAR-001 (Maria Santos, 22, petite frame with olive skin, warm brown eyes, heart-shaped face, dark brown hair in high ponytail with red ribbon, wearing white blouse and navy blue pants) stands by the window, gazing out at the rain with a mixture of fear and determination.",
+      "dialogue": {
+        "speaker": "Maria Santos",
+        "line": "Anak, 'yan ang dahilan kung bakit ako d'yan..."
+      }
+    },
+    {
+      "shot": 2,
+      "time": "3-6s",
+      "camera": "Medium two-shot, slightly wider angle",
+      "action": "CHAR-001's best friend Ana Santos (CHAR-002, 21, same build, long straight black hair, similar warm eyes, wearing pastel pink blouse) enters frame from left, noticing Maria's expression. Her hands are wrapped in a worn notebook.",
+      "dialogue": {
+        "speaker": "Ana Santos",
+        "line": "Ano 'yan na nakita mo?"
+      }
+    },
+    {
+      "shot": 3,
+      "time": "6-10s",
+      "camera": "Wide shot, static, capturing both characters in the cluttered living room with family photos on the wall and the same family cat sleeping on the couch",
+      "action": "Maria turns slowly, holding up the letter, her face pale but determined. The camera lingers on the envelope's unfamiliar handwriting. The cat stirs but doesn't wake. Outside, rain continues to patter.",
+      "dialogue": null
+    }
+  ],
+  "next_clip_starts_with": "Maria opens the letter, her hands shaking slightly as she reads the unfamiliar words.",
+  "negative_prompt": "low quality, blurry, real photo, 3D render, photorealistic, cartoon, drawing, sketch, bad anatomy, extra limbs, missing hands, extra fingers, fused fingers, disfigured, deformed, bad proportions, unrealistic, inconsistent lighting, out of focus, different style"
+}

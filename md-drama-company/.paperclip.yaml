@@ -1,0 +1,47 @@
+schema: paperclip/v1
+agents:
+  ceo:
+    adapter:
+      type: process
+      config: {}
+    budgetMonthlyCents: 50000
+  head-of-creative:
+    adapter:
+      type: process
+      config: {}
+    budgetMonthlyCents: 30000
+  story-intake:
+    adapter:
+      type: process
+      config: {}
+    budgetMonthlyCents: 20000
+  story-bible-creator:
+    adapter:
+      type: process
+      config: {}
+    budgetMonthlyCents: 30000
+  episode-writer:
+    adapter:
+      type: process
+      config: {}
+    budgetMonthlyCents: 40000
+  continuity-supervisor:
+    adapter:
+      type: process
+      config: {}
+    budgetMonthlyCents: 25000
+  google-flow-prompt-engineer:
+    adapter:
+      type: process
+      config: {}
+    budgetMonthlyCents: 40000
+  json-validator:
+    adapter:
+      type: process
+      config: {}
+    budgetMonthlyCents: 20000
+  production-coordinator:
+    adapter:
+      type: process
+      config: {}
+    budgetMonthlyCents: 25000

@@ -10,9 +10,8 @@
 #
 services:
   paperclip:
-    build:
-      context: ..
-      dockerfile: Dockerfile
+    image: ghcr.io/paperclipai/paperclip:latest
+    pull_policy: if_not_present
     # Ceiling on processes. The image makes tini PID 1 so orphaned agent
     # descendants are reaped instead of piling up as zombies; this is the
     # backstop if something leaks anyway — the container hits its own limit and
